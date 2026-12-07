@@ -102,6 +102,7 @@ a { color: inherit; }
 .gate.l { left: 0; border-right: 6px solid var(--gold-d); }
 .gate.r { right: 0; border-left: 6px solid var(--gold-d); }
 #preloader.open .gate { display: block; }
+#preloader.open { background: transparent; }
 #preloader.open .pl-inner, #preloader.open .pl-fire, #preloader.open canvas { opacity: 0; transition: opacity .3s; }
 #preloader.open.go .gate.l { transform: translateX(-102%); }
 #preloader.open.go .gate.r { transform: translateX(102%); }

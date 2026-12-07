@@ -45,7 +45,7 @@
   const music = document.getElementById('bgMusic');
   const musicBtn = document.getElementById('musicBtn');
   // Playlist: kill-this-love -> ho-oi -> beatbox -> (lặp lại)
-  const playlist = ['/music/kill-this-love.mp3', '/music/ho-oi.mp3', '/music/beatbox-mientay.mp3'];
+  const playlist = ['music/kill-this-love.mp3', 'music/ho-oi.mp3', 'music/beatbox-mientay.mp3'];
   let track = parseInt(sessionStorage.getItem('musicI') || '0', 10) || 0;
   if (track >= playlist.length) track = 0;
   if (music) {
